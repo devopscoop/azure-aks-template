@@ -8,7 +8,7 @@ terraform {
   required_providers {
     azurerm = {
       source  = "registry.opentofu.org/hashicorp/azurerm"
-      version = "5.15.0"
+      version = "5.16.0"
     }
   }
   backend "azurerm" {
